@@ -1,0 +1,10 @@
+{
+  "Global": {
+    "please_waiting": "Please waiting"
+  },
+  "Login": {
+    "username": "Username",
+    "password": "Password",
+    "login": "Login"
+  }
+}

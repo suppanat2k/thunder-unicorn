@@ -1,0 +1,10 @@
+{
+  "Global": {
+    "please_waiting": "กรุณารอสักครู่"
+  },
+  "Login": {
+    "username": "ชื่อผู้ใช้",
+    "password": "รหัสผ่าน",
+    "login": "เข้าสู่ระบบ"
+  }
+}
